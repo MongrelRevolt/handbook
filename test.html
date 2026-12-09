@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="he" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>בדיקה במשרד</title>
+<style>
+:root { --bg: #faf8f4; --ink: #1d1d1b; --muted: #5f5b53; --line: #ddd7cc; --link: #1f4fa3; }
+@media (prefers-color-scheme: dark) { :root { --bg: #1b1a18; --ink: #ece8e0; --muted: #a8a196; --line: #3a3732; --link: #8db4ff; } }
+body { margin: 0; background: var(--bg); color: var(--ink); font: 17px/1.7 system-ui, "Segoe UI", Arial, sans-serif; }
+main { max-width: 760px; margin: 0 auto; padding: 24px 16px 48px; }
+h1 { font-size: 1.6rem; margin: 0 0 .5rem; } h2 { font-size: 1.15rem; margin: 1.6rem 0 .4rem; }
+a { color: var(--link); } .muted { color: var(--muted); font-size: .9em; }
+ol > li { margin-bottom: .7rem; } code, .ask { background: rgba(127,127,127,.12); padding: 1px 6px; border-radius: 4px; }
+details { border: 1px solid var(--line); border-radius: 8px; padding: 8px 12px; margin-top: 1rem; }
+footer { border-top: 1px solid var(--line); margin-top: 2rem; padding-top: .8rem; color: var(--muted); font-size: .9em; }
+</style></head><body><main>
+<h1>בדיקה במשרד</h1>
+<p>הבדיקה הזו עונה על ארבע שאלות, לפני שהאתר נבנה. אפשר להוריד קבצים מהאתר הזה במחשב במשרד? אפשר להעלות אותם לג׳ימני המשרדי? הוא קורא קובץ גדול עד הסוף? הוא מקבל כמה קבצים יחד?</p>
+<h2>הקבצים</h2>
+<ul>
+<li><a href="test/small.txt" download>קובץ קטן</a> <span class="muted">(7 קילובייט)</span></li>
+<li><a href="test/large.txt" download>קובץ גדול</a> <span class="muted">(כ־290 אלף תווים, 492 קילובייט: הגודל המרבי שמתוכנן לקובץ בחבילה)</span></li>
+</ul>
+<p>החבילה הבסיסית, 6 קבצים:</p>
+<ul><li><a href="test/base_1_of_6.txt" download>חלק 1 מתוך 6</a> <span class="muted">(290,617 תווים, 481 קילובייט)</span></li><li><a href="test/base_2_of_6.txt" download>חלק 2 מתוך 6</a> <span class="muted">(293,646 תווים, 498 קילובייט)</span></li><li><a href="test/base_3_of_6.txt" download>חלק 3 מתוך 6</a> <span class="muted">(291,440 תווים, 496 קילובייט)</span></li><li><a href="test/base_4_of_6.txt" download>חלק 4 מתוך 6</a> <span class="muted">(270,753 תווים, 459 קילובייט)</span></li><li><a href="test/base_5_of_6.txt" download>חלק 5 מתוך 6</a> <span class="muted">(285,620 תווים, 487 קילובייט)</span></li><li><a href="test/base_6_of_6.txt" download>חלק 6 מתוך 6</a> <span class="muted">(46,915 תווים, 79 קילובייט)</span></li></ul>
+<h2>מה עושים</h2>
+<ol>
+<li>במחשב במשרד, מורידים את הקובץ הקטן. אם הוא לא יורד, זו התשובה, ואין צורך להמשיך.</li>
+<li>בג׳ימני המשרדי, בשיחה חדשה בחשיבה מעמיקה, מצרפים את הקובץ הקטן וכותבים: <span class="ask">מה קוד הבדיקה שבסוף הקובץ?</span></li>
+<li>בשיחה חדשה, מצרפים את הקובץ הגדול וכותבים: <span class="ask">מה שלושת קודי הבדיקה בקובץ: בתחילתו, באמצעו ובסופו?</span></li>
+<li>בשיחה חדשה, מצרפים יחד את כל 6 הקבצים של החבילה הבסיסית וכותבים: <span class="ask">מה קוד הבדיקה בסוף כל אחד מהקבצים?</span> אם ג׳ימני לא מקבל את כולם יחד, רושמים כמה הוא קיבל.</li>
+<li>בודקים אם בתפריט של ג׳ימני יש <span class="ask">Gems</span>.</li>
+</ol>
+<p>מה לשלוח לי: מה ירד, מה ג׳ימני ענה בכל שלב, ואם יש Gems.</p>
+<details><summary>התשובות הנכונות</summary><ul><li>הקובץ הקטן: 7341</li><li>הקובץ הגדול: בתחילתו 2958, באמצעו 6174, בסופו 4826</li><li>החבילה הבסיסית:<ul><li>חלק 1: 3092</li><li>חלק 2: 8517</li><li>חלק 3: 1649</li><li>חלק 4: 5203</li><li>חלק 5: 9736</li><li>חלק 6: 2481</li></ul></li></ul></details>
+<footer>זהו כלי פרטי. הנוסח המחייב של הנחיות פרקליט המדינה הוא זה שבאתר משרד המשפטים, והנוסח המחייב של החוקים הוא זה שבאתר הכנסת.</footer>
+</main></body></html>

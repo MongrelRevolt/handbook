@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="he" dir="rtl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>אודות · מאגר ההנחיות והחקיקה הפלילית</title><script>try{if(!localStorage.getItem('maagar-agreed'))document.documentElement.classList.add('gated')}catch(e){document.documentElement.classList.add('gated')}</script><style>
+:root{--bg:#f6f5f1;--surface:#fff;--surface-2:#efede6;--line:#d6d2c6;--line-strong:#a9a496;--text:#1c1c21;--muted:#4b4b57;--faint:#6b6b78;
+--accent:#1d4fb8;--accent-hover:#163f94;--accent-ink:#fff;--accent-soft:#e5ecfb;--ok:#1d6638;--ok-soft:#e1f1e6;--warn:#7d4700;--warn-soft:#fbeed8;
+--bad:#a11c1c;--bad-soft:#fbe4e4;--analysis:#5b3b8c;--analysis-soft:#efe8f8;--quote:#f7f3e8;--quote-line:#c9b98d;--focus:#f2a900;
+--shadow:0 1px 2px rgba(0,0,0,.06),0 4px 16px rgba(0,0,0,.06);--scale:1;--font:"Segoe UI","Noto Sans Hebrew","Arial Hebrew",Arial,sans-serif;
+--radius:10px;--gap:16px;color-scheme:light}
+@media (prefers-color-scheme:dark){:root{--bg:#141418;--surface:#1d1d23;--surface-2:#26262e;--line:#3a3a45;--line-strong:#5a5a68;--text:#ececf1;
+--muted:#c2c2cc;--faint:#a0a0ac;--accent:#8fb0ff;--accent-hover:#b3caff;--accent-ink:#0f1422;--accent-soft:#24304d;--ok:#86d6a1;--ok-soft:#183625;
+--warn:#f3c27a;--warn-soft:#3a2a12;--bad:#ff9c9c;--bad-soft:#401c1c;--analysis:#cdb5f5;--analysis-soft:#2d2440;--quote:#23211b;--quote-line:#7d6f48;
+--shadow:0 1px 2px rgba(0,0,0,.4);color-scheme:dark}}
+*{box-sizing:border-box}html{font-size:calc(18px * var(--scale))}
+body{margin:0;background:var(--bg);color:var(--text);font-family:var(--font);line-height:1.65}
+button,input,select{font:inherit;color:inherit}a{color:var(--accent)}a:hover{color:var(--accent-hover)}
+:focus-visible{outline:3px solid var(--focus);outline-offset:2px;border-radius:4px}
+.visually-hidden{position:absolute!important;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+.skip{position:absolute;top:-100px;right:16px;background:var(--accent);color:var(--accent-ink);padding:10px 16px;border-radius:8px;z-index:50}.skip:focus{top:10px}
+.top{position:sticky;top:0;z-index:20;display:flex;flex-wrap:wrap;align-items:center;gap:8px 24px;padding:10px 24px;background:var(--surface);border-bottom:1px solid var(--line);box-shadow:var(--shadow)}
+.brand-name{font-weight:700;font-size:1.15rem}.brand-version{color:var(--faint);font-size:.8rem}
+.tabs{display:flex;flex-wrap:wrap;gap:4px;flex:1}
+.tabs button{border:0;background:none;padding:8px 14px;border-radius:8px;cursor:pointer;font-weight:600;color:var(--muted);min-height:44px}
+.tabs button:hover{background:var(--surface-2);color:var(--text)}.tabs button[aria-current="page"]{background:var(--accent-soft);color:var(--accent)}
+.size{display:flex;gap:4px}
+.ghost{border:1px solid var(--line);background:var(--surface);border-radius:8px;min-width:44px;min-height:40px;cursor:pointer;font-weight:700}.ghost:hover{background:var(--surface-2)}
+main{max-width:1240px;margin:0 auto;padding:24px 24px 80px}main:focus{outline:none}
+h1{font-size:1.6rem;margin:8px 0 12px;line-height:1.3}h2{font-size:1.3rem;margin:28px 0 10px;line-height:1.35}h3{font-size:1.1rem;margin:0}
+p{margin:0 0 12px}.lead{font-size:1.08rem;color:var(--muted);max-width:74ch}.muted{color:var(--muted)}.small{font-size:.88rem}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:18px 22px;margin:0 0 var(--gap);box-shadow:var(--shadow)}
+.notice{border-radius:var(--radius);padding:14px 18px;margin:0 0 var(--gap);border:1px solid var(--line);background:var(--surface)}
+.notice.warn{background:var(--warn-soft);border-color:var(--warn)}.notice.info{background:var(--accent-soft);border-color:var(--accent)}.notice p:last-child{margin:0}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;min-height:44px;padding:8px 18px;border-radius:8px;border:1px solid var(--accent);background:var(--accent);color:var(--accent-ink);font-weight:600;cursor:pointer;text-decoration:none}
+.btn:hover{background:var(--accent-hover);border-color:var(--accent-hover);color:var(--accent-ink)}
+.btn.quiet{background:none;border-color:var(--line-strong);color:var(--text)}.btn.quiet:hover{background:var(--surface-2)}
+.link{border:0;background:none;color:var(--accent);text-decoration:underline;cursor:pointer;padding:2px 0;font:inherit}
+label{font-weight:600}.field{display:flex;flex-direction:column;gap:6px;margin:0 0 14px}
+input[type=search]{border:1px solid var(--line-strong);background:var(--surface);border-radius:8px;padding:8px 12px;min-height:44px;width:100%}
+.searchrow{display:flex;gap:8px;max-width:760px}.searchrow input{flex:1;font-size:1.08rem}
+fieldset{border:1px solid var(--line);border-radius:8px;padding:10px 14px;margin:0 0 14px}legend{font-weight:600;padding:0 6px}
+.choice{display:inline-flex;align-items:center;gap:8px;font-weight:400;min-height:40px;margin-inline-end:16px}.choice input{width:20px;height:20px}
+.chip{display:inline-block;padding:1px 10px;border-radius:99px;font-size:.8rem;font-weight:600;border:1px solid var(--line-strong);color:var(--muted);background:var(--surface);white-space:nowrap}
+.k-must{color:var(--bad);border-color:var(--bad);background:var(--bad-soft)}.k-forbid{color:var(--warn);border-color:var(--warn);background:var(--warn-soft)}
+.k-discretion{color:var(--accent);border-color:var(--accent);background:var(--accent-soft)}.k-advice{color:var(--ok);border-color:var(--ok);background:var(--ok-soft)}
+.k-define{color:var(--muted)}.k-policy{color:var(--analysis);border-color:var(--analysis);background:var(--analysis-soft)}
+.chip.mustc{color:var(--accent);border:1px dashed var(--accent);background:var(--surface)}.chip.gone{color:var(--bad);border-color:var(--bad)}
+.stats{display:flex;flex-wrap:wrap;gap:8px;list-style:none;padding:0;margin:0 0 var(--gap)}
+.stats li{padding:6px 14px;border-radius:99px;border:1px solid var(--line);background:var(--surface);font-weight:600}
+dl.kinds{display:grid;grid-template-columns:max-content 1fr;gap:8px 16px;max-width:900px}dl.kinds dt{padding-top:2px}dl.kinds dd{margin:0}
+details.q{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);margin:0 0 10px}
+details.q>summary{cursor:pointer;padding:12px 18px;font-weight:700;display:flex;flex-wrap:wrap;gap:6px 14px;align-items:baseline;min-height:44px}
+details.q>summary .meta{font-weight:400;color:var(--muted)}details.q>.body{padding:0 18px 12px}
+.list-plain{list-style:none;padding:0;margin:0}.list-plain>li{padding:6px 0;border-top:1px solid var(--line)}.list-plain>li:first-child{border-top:0}
+.book{display:grid;grid-template-columns:320px minmax(0,1fr);gap:32px;align-items:start}
+.toc{position:sticky;top:84px;max-height:calc(100vh - 104px);overflow:auto;background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:14px;font-size:.9rem}
+.toc h2{font-size:.92rem;margin:14px 0 4px;color:var(--muted)}.toc .tdom:first-of-type>h2{margin-top:10px}
+.toc ul{list-style:none;margin:0;padding:0}.toc li a{display:flex;gap:8px;align-items:baseline;padding:4px 6px;border-radius:6px;text-decoration:none;color:var(--text)}
+.toc li a:hover{background:var(--surface-2)}.toc a[aria-current="location"]{background:var(--accent-soft);color:var(--accent);font-weight:700}
+.toc .num{color:var(--muted);font-variant-numeric:tabular-nums;min-width:3.2em;flex:none}.toc .gone a{color:var(--faint)}
+.reading{max-width:80ch}
+.crumbs{margin:0}.meta-line{display:flex;flex-wrap:wrap;gap:6px 10px;align-items:center;color:var(--muted);font-size:.92rem;margin:0 0 14px}
+.rule{scroll-margin-top:90px}.rule:focus{outline:none}
+.rule-head{display:flex;flex-wrap:wrap;gap:8px 10px;align-items:center;margin-bottom:10px}
+dl.fields{display:grid;grid-template-columns:max-content 1fr;gap:6px 14px;margin:0}
+dl.fields dt{font-weight:700;color:var(--muted)}dl.fields dd{margin:0;text-align:justify}dl.fields ul{margin:0;padding-inline-start:20px}
+.srcs .link{margin-inline-end:12px}
+blockquote{margin:10px 0 0;padding:8px 14px;background:var(--quote);border-inline-start:4px solid var(--quote-line);border-radius:4px;text-align:justify}
+blockquote .where,.para .where{display:block;color:var(--faint);font-size:.82rem;margin-top:4px}
+.para{margin:0 0 10px;text-align:justify}.para .where{display:inline;margin:0 0 0 8px}
+details.check{margin-top:10px;font-size:.9rem;color:var(--muted)}details.check summary{cursor:pointer}
+.lh{font-weight:700;color:var(--accent);margin:22px 0 6px}.lh0{font-size:1.2rem}.lh1{font-size:1.1rem}
+.sec{padding:8px 0;border-top:1px solid var(--line);scroll-margin-top:90px}.sec .sh{font-weight:700}.sec .st{text-align:justify}.sec.rep{color:var(--faint)}
+.sec .chip{text-decoration:none;margin-inline-start:8px}.sec.flash,.rule.flash{outline:3px solid var(--focus);outline-offset:3px}
+mark{background:#ffe27a;color:inherit;border-radius:3px;padding:0 1px}@media (prefers-color-scheme:dark){mark{background:#6e5a10}}
+.found h3{font-size:1rem;margin:18px 0 6px}.empty{text-align:center;padding:40px 20px;color:var(--muted)}
+.lawlist td,.lawlist th{text-align:start;padding:8px 10px;border-bottom:1px solid var(--line)}.lawlist{border-collapse:collapse;width:100%}.lawlist .num{text-align:center}
+.path{list-style:none;padding:0;margin:0 0 8px;counter-reset:st}.path>li{counter-increment:st}
+.path.num>li>details>summary::before{content:counter(st);display:inline-flex;align-items:center;justify-content:center;min-width:1.9em;height:1.9em;border-radius:99px;background:var(--accent-soft);color:var(--accent);font-weight:700;font-size:.85rem}
+.stage{color:var(--muted);margin:0 0 6px}h4.grp{font-size:.95rem;margin:14px 0 2px;color:var(--muted)}
+.toc h3{font-size:.8rem;margin:8px 0 2px;color:var(--faint);font-weight:600}
+.related{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:12px 18px;margin:0 0 var(--gap)}
+.related h2{font-size:1rem;margin:0 0 8px}.related dl.fields dd{text-align:start}
+.tlist{list-style:none;padding:0;margin:0}.tlist li{padding:10px 0;border-top:1px solid var(--line)}.tlist li:first-child{border-top:0}
+.tlist .t-key{font-weight:700}.tlist .t-what{color:var(--muted);font-size:.92rem;display:block;margin-top:2px}
+@media (max-width:900px){.book{grid-template-columns:1fr}.toc{position:static;max-height:60vh;border:0;box-shadow:none}.top{position:static;padding:8px 14px}main{padding:16px 14px 60px}
+dl.fields,dl.kinds{grid-template-columns:1fr}dl.fields dt{margin-top:6px}}
+@media print{.top,.toc,.filters,.skip,.srcs,details.check{display:none!important}.book{display:block}.card{box-shadow:none;break-inside:avoid}body{background:#fff}}
+
+html.gated body > *:not(.gate){visibility:hidden}
+.gate{position:fixed;inset:0;background:var(--bg);z-index:50;display:flex;align-items:center;justify-content:center;padding:16px;overflow:auto}
+.gate-box{max-width:560px;width:100%;background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);padding:24px}
+.gate-box h1{font-size:1.4rem;margin:0 0 12px}.gate-box label{display:block;font-weight:600;margin:16px 0 6px}
+.gate-box input{width:100%;box-sizing:border-box;font:inherit;padding:10px 12px;border:1px solid var(--line-strong);border-radius:8px;background:var(--surface);color:var(--text)}
+.gate-box button{margin-top:12px}.gate-msg{color:var(--bad);min-height:1.4em;margin:8px 0 0}
+.site-links{display:flex;gap:12px;flex-wrap:wrap;align-items:center}.site-links a{color:var(--accent);font-weight:600;text-decoration:none}
+.site-links a:hover,.site-links a:focus-visible{text-decoration:underline}
+.site-foot{border-top:1px solid var(--line);margin:32px auto 0;padding:16px;max-width:1100px;color:var(--muted);font-size:.92rem;line-height:1.6}
+.site-foot p{margin:.2rem 0}.page{max-width:900px;margin:0 auto;padding:24px 16px}.page h1{font-size:1.7rem;margin:0 0 8px}
+.page h2{font-size:1.2rem;margin:28px 0 8px}.pkg{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:14px 16px;margin:12px 0}
+.pkg h3{margin:0 0 6px;font-size:1.05rem}.pkg ul{margin:6px 0 0;padding-inline-start:20px}.pkg .muted{color:var(--muted);font-size:.9rem}
+.who p{margin:0}.instr{white-space:pre-wrap;background:var(--surface-2);border:1px solid var(--line);border-radius:8px;padding:12px;font-size:.9rem;max-height:320px;overflow:auto}
+</style></head><body>
+<a class="skip" href="#main">דילוג לתוכן</a>
+<header class="top" role="banner"><div class="brand"><span class="brand-name">מאגר ההנחיות והחקיקה הפלילית</span></div><nav class="site-links" aria-label="עוד באתר"><a href="index.html">המאגר</a><a href="packages.html">חבילות לג׳ימני</a><a href="about.html">אודות</a><a href="changes.html">מה השתנה</a></nav></header>
+<main id="main" tabindex="-1" class="page"><h1>אודות</h1><h2>מה זה</h2><p>מאגר ההנחיות והחקיקה הפלילית מרכז את הנחיות פרקליט המדינה שבתוקף ואת החוקים שהן נשענות עליהם. כל הנחיה מפורקת להוראות במילים שלנו: מי, מה, באילו תנאים וחריגים, באיזה מועד ובאישור מי, עם המקום בהנחיה שממנו כל הוראה באה. נכון ל־8.12.2026: 194 הנחיות בתוקף, 4,503 הוראות, 68 חוקים.</p><h2>איך נעשה</h2><p>כל הנחיה נקראה פעמיים, בשתי קריאות נפרדות. כלי בדק כל מספר, תאריך, מועד וסעיף שבהוראה מול הטקסט של ההנחיה, וקריאה שלישית הכריעה, מול הטקסט, היכן ששתי הקריאות נבדלו. אחר כך עברו ההוראות בקרת איכות של מודל ממשפחה אחרת. החוקים פורקו לסעיפים בלי עריכה.</p><h2>המעמד</h2><p>זהו כלי פרטי. הנוסח המחייב של הנחיות פרקליט המדינה הוא זה שבאתר משרד המשפטים, והנוסח המחייב של החוקים הוא זה שבאתר הכנסת.</p><h2>מקורות</h2><p>ההנחיות: מאתר משרד המשפטים; ליד כל הנחיה קישור לדף שלה שם. בקבצי ה־PDF באתר יש הנחיות שהספרות בשכבת הטקסט שלהן משובשות; כאן הן תוקנו מול הדף. החוקים: מהמאגר הלאומי של החקיקה או מוויקיטקסט; ליד כל חוק כתוב מקורו. הטקסטים שנלקחו מוויקיטקסט מפורסמים שם ברישיון CC BY-SA.</p><h2>עדכונים</h2><p>האתר מתעדכן אחרי כל שינוי במאגר. לכל חבילה תאריך, ו<a href="changes.html">בדף מה השתנה</a> כתוב מה השתנה בכל עדכון.</p><h2>מי</h2><div class="who"><p>נועם מדר, מתמחה</p><p>פרקליטות המדינה - המחלקה הכלכלית</p><p><a href="mailto:NoamMad@justice.gov.il">NoamMad@justice.gov.il</a></p></div></main><footer class="site-foot" role="contentinfo"><p>זהו כלי פרטי. הנוסח המחייב של הנחיות פרקליט המדינה הוא זה שבאתר משרד המשפטים, והנוסח המחייב של החוקים הוא זה שבאתר הכנסת.</p><p>נועם מדר, מתמחה · פרקליטות המדינה - המחלקה הכלכלית · <a href="mailto:NoamMad@justice.gov.il">NoamMad@justice.gov.il</a></p><p>נכון ל־8.12.2026. <nav class="site-links" aria-label="עוד באתר"><a href="index.html">המאגר</a><a href="packages.html">חבילות לג׳ימני</a><a href="about.html">אודות</a><a href="changes.html">מה השתנה</a></nav></p></footer><script>(function(){var K='maagar-agreed',d=document.documentElement;if(!d.classList.contains('gated'))return;
+var g=document.createElement('div');g.className='gate';g.setAttribute('role','dialog');g.setAttribute('aria-modal','true');g.setAttribute('aria-labelledby','gate-h');
+g.innerHTML="<div class=\"gate-box\"><h1 id=\"gate-h\">מאגר ההנחיות והחקיקה הפלילית</h1><p>זהו כלי פרטי. הנוסח המחייב של הנחיות פרקליט המדינה הוא זה שבאתר משרד המשפטים, והנוסח המחייב של החוקים הוא זה שבאתר הכנסת.</p><p class=\"muted\">נועם מדר, מתמחה<br>פרקליטות המדינה - המחלקה הכלכלית<br>NoamMad@justice.gov.il</p><label for=\"gate-in\">כדי להיכנס, הקלידו: אני מסכים (או: אני מסכימה)</label><input id=\"gate-in\" autocomplete=\"off\" spellcheck=\"false\"><button type=\"button\" class=\"btn\" id=\"gate-go\">כניסה</button><p class=\"gate-msg\" id=\"gate-msg\" role=\"alert\"></p></div>";document.body.appendChild(g);var i=g.querySelector('#gate-in');setTimeout(function(){i.focus()},0);
+function go(){var v=i.value.replace(/[\s.,!״"׳']+/g,' ').trim();if(v==='אני מסכים'||v==='אני מסכימה'){try{localStorage.setItem(K,new Date().toISOString())}catch(e){}
+g.remove();d.classList.remove('gated');var m=document.getElementById('main');if(m)m.focus()}else{g.querySelector('#gate-msg').textContent='כדי להיכנס, יש להקליד: אני מסכים, או: אני מסכימה.'}}
+g.querySelector('#gate-go').addEventListener('click',go);i.addEventListener('keydown',function(e){if(e.key==='Enter')go()})})();</script></body></html>

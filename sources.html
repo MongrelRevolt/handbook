@@ -74,9 +74,15 @@ details.check{margin-top:10px;font-size:.9rem;color:var(--muted)}details.check s
 mark{background:#ffe27a;color:inherit;border-radius:3px;padding:0 1px}@media (prefers-color-scheme:dark){mark{background:#6e5a10}}
 .found h3{font-size:1rem;margin:18px 0 6px}.empty{text-align:center;padding:40px 20px;color:var(--muted)}
 .lawlist td,.lawlist th{text-align:start;padding:8px 10px;border-bottom:1px solid var(--line)}.lawlist{border-collapse:collapse;width:100%}.lawlist .num{text-align:center}
-.path{list-style:none;padding:0;margin:0 0 8px;counter-reset:st}.path>li{counter-increment:st}
-.path.num>li>details>summary::before{content:counter(st);display:inline-flex;align-items:center;justify-content:center;min-width:1.9em;height:1.9em;border-radius:99px;background:var(--accent-soft);color:var(--accent);font-weight:700;font-size:.85rem}
-.stage{color:var(--muted);margin:0 0 6px}h4.grp{font-size:.95rem;margin:14px 0 2px;color:var(--muted)}
+/* the contents, as in a book (10 Dec 2026): a domain a big head, its subjects subheads, a guideline a line led by dots to its count */
+.contents>h2{font-size:1.25rem;margin:4px 0 10px}.contents h3.chap{font-size:1.12rem;margin:24px 0 4px}.contents .chap-first{margin-top:6px}
+.contents h4.topic{font-size:1rem;margin:10px 0 2px;color:var(--muted)}
+ul.lines{list-style:none;margin:0 0 4px;padding:0;padding-inline-start:1.1em}ul.lines li{display:flex;align-items:baseline;padding:1px 0;text-align:start}
+ul.lines li>a{flex:0 1 auto;display:flex;align-items:baseline;text-decoration:none;color:var(--text)}ul.lines li>a:hover{text-decoration:underline;color:var(--accent)}
+ul.lines .num{flex:none;min-width:3.6em;font-variant-numeric:tabular-nums;color:var(--muted)}
+ul.lines .dots{flex:1 1 24px;min-width:24px;border-bottom:1px dotted var(--line-strong);margin:0 8px .35em}
+ul.lines .cnt{flex:none;white-space:nowrap;font-size:.9rem;color:var(--muted)}
+.home-side h3{font-size:1rem;margin:18px 0 6px}table.defs .t-def{text-align:justify}
 .toc h3{font-size:.8rem;margin:8px 0 2px;color:var(--faint);font-weight:600}
 .related{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:12px 18px;margin:0 0 var(--gap)}
 .related h2{font-size:1rem;margin:0 0 8px}.related dl.fields dd{text-align:start}
@@ -92,7 +98,6 @@ mark{background:#ffe27a;color:inherit;border-radius:3px;padding:0 1px}@media (pr
  .book.has-pane .fulltext{display:none}}
 @media (min-width:1800px){.book.has-pane{grid-template-columns:300px minmax(0,1fr) minmax(420px,34%)}}
 @media (min-width:1200px){.home{display:grid;grid-template-columns:minmax(0,900px) minmax(320px,1fr);gap:48px;align-items:start}.home-side{border-inline-start:1px solid var(--line);padding-inline-start:28px}}
-.path details.q>summary .meta{margin-inline-start:auto}
 .rule .prose{margin:0 0 6px;text-align:justify}.prose .srcs .link{margin:0}.rule .secline{margin:0 0 4px;color:var(--muted)}.fieldsd{margin-top:4px;font-size:.92rem}.fieldsd summary{cursor:pointer;color:var(--muted)}
 .related .rel{margin:0 0 8px;text-align:start}.related .rel b{margin-inline-end:6px}.rel-laws{list-style:none;margin:2px 0 0;padding:0}.rel-laws li{margin:0 0 4px;text-align:start}
 .rel-law{font-weight:600}.rel-sec a{white-space:nowrap}.lawpane .card{margin-bottom:12px}
@@ -149,9 +154,10 @@ h2{font-size:1.1rem;text-decoration:underline;text-underline-offset:5px;margin:2
 main,p,.lead,dd,.para,.st,blockquote,li,.gate-box p{text-align:justify}h2,h3,h4,legend,summary,.rule-head,.toc,.tabs,.stats,th,td{text-align:start}.lead{color:#000;font-size:1rem;max-width:none}.muted,.small{color:#1a1a1a}
 .card,.related,details.q,.pkg,.notice{background:none;border:0;border-top:1px solid var(--line);border-radius:0;box-shadow:none;padding:14px 0;margin:0}
 details.q{border-top:0;padding:0}details.q>summary{padding:2px 0;min-height:0}details.q>.body{padding:0 0 10px}input[type=checkbox],input[type=radio]{accent-color:#000}
-.path.num>li>details>summary::before{content:counter(st) ".";background:none;border-radius:0;min-width:1.6em;height:auto;color:#000;font-size:1rem}
-.path details.q>summary{align-items:baseline}.path details.q>summary::after{content:"";flex:1 1 32px;order:1;border-bottom:1px dotted #000;margin:0 10px .55em;min-width:24px}
-.path details.q>summary .meta{order:2;margin-inline-start:0;white-space:nowrap}
+/* the contents as in a book (the user, 10 Dec 2026: "בכותרת גדולה ובתת כותרת את הנושאים תחתיה. כמו בספר או מאמר") */
+.contents>h2{font-size:1.2rem}.contents h3.chap{font-size:1.12rem;text-decoration:underline;text-underline-offset:5px;line-height:1.6}
+.contents h4.topic{color:#000;font-size:1rem;line-height:1.5}ul.lines li>a{color:#000;text-decoration:none}ul.lines li>a:hover{color:var(--accent);text-decoration:underline}
+ul.lines .num,ul.lines .cnt{color:#000}ul.lines .dots{border-bottom:1px dotted #000}.home-side h3{font-size:1rem;text-decoration:none}
 .chip,.k-must,.k-forbid,.k-discretion,.k-advice,.k-define,.k-policy,.chip.gone{display:inline;border:0;border-radius:0;background:none;padding:0;color:#000;font-size:1em;font-weight:700;white-space:nowrap}
 .chip::before{content:"("}.chip::after{content:")"}
 .stats{display:block;margin:0 0 16px}.stats li{display:inline;border:0;border-radius:0;background:none;padding:0;font-weight:400}.stats li+li::before{content:" · "}
@@ -164,7 +170,7 @@ blockquote{background:none;border-inline-start:2px solid #000;border-radius:0;pa
 .toc li a{border-radius:0;padding:2px 4px}.toc a[aria-current="location"]{background:#f2f2f2;color:#000;font-weight:700;text-decoration:underline}.toc h2,.toc h3{color:#000;text-decoration:none}
 .srcpane{border-inline-start:1px solid #000}.srcpane .pane-h{background:#fff;border-bottom:1px solid #000}.srcpane .para{font-size:.95rem;line-height:1.5}
 .srcpane .para.hit{background:#fff3b8;box-shadow:inset -3px 0 0 #000}
-.toc li,.toc a,table li,.srcpane .where{text-align:start}.meta-line,.crumbs,.stage,.tlist .t-what,h4.grp,.lh{color:#000}.lh{text-decoration:underline}
+.toc li,.toc a,table li,.srcpane .where{text-align:start}.meta-line,.crumbs,.tlist .t-what,.lh{color:#000}.lh{text-decoration:underline}
 dl.fields dt{color:#000}details.check{color:#1a1a1a}
 /* every text at a line and a half on the screen (the user, 10 Dec 2026: "אתה חושב שיותר נכון לצמצם את כל הטקסטים לשורה וחצי?");
    the Word editions keep their double spacing (2 Dec 2026) */
